@@ -235,8 +235,8 @@ class GeminiApiService {
         val request = Request.Builder()
             .url(url)
             .addHeader("Authorization", "Bearer $apiKey")
-            .addHeader("HTTP-Referer", "https://github.com/TheOrionGD/LOCK-SECURE")
-            .addHeader("X-Title", "LOCK-SECURE")
+            .addHeader("HTTP-Referer", "https://github.com/TheOrionGD/Karilockx")
+            .addHeader("X-Title", "KARILOCKX")
             .post(requestBody)
             .build()
 

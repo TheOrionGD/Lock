@@ -38,7 +38,7 @@ An intelligent Android application built with **Jetpack Compose**, **Material 3*
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/TheOrionGD/LOCK-SECURE.git
+   git clone https://github.com/TheOrionGD/Karilockx.git
    ```
 2. Open the project in Android Studio.
 3. Sync Gradle and build:
@@ -50,7 +50,7 @@ An intelligent Android application built with **Jetpack Compose**, **Material 3*
 
 ## 📦 Releases
 
-Download the latest signed `.apk` or Google Play `.aab` bundle directly from the [Releases](https://github.com/TheOrionGD/LOCK-SECURE/releases) tab.
+Download the latest signed `.apk` or Google Play `.aab` bundle directly from the [Releases](https://github.com/TheOrionGD/Karilockx/releases) tab.
 
 ---
 
